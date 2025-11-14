@@ -1,0 +1,48 @@
+body {
+    background-color: lightskyblue;
+    font-family: Verdana, sans-serif;
+    line-height: 1.6;
+    margin: 20px;
+}
+
+a {
+    color: darkred;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+.left {
+    float: left;
+    width: 35%;
+    margin: 10px 15px 10px 0;
+}
+
+.right {
+    float: right;
+    width: 35%;
+    margin: 10px 0 10px 15px;
+    clear: both;
+}
+
+p {
+    text-align: justify;
+}
+
+
+.p1 {
+    color: lightcyan;
+    font-style: italic;
+}
+
+.p2 {
+    color:darkcyan;
+    text-decoration: underline;
+}
+
+.p3 span {
+    color: blue;
+}
